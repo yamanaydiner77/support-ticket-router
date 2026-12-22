@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+joblib
+anthropic
+python-dotenv
+ipykernel
+kagglehub
